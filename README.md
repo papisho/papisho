@@ -27,7 +27,7 @@ that retrains daily and grades itself against the bookmakers.
 
 | | Project | What it is |
 | :---: | --- | --- |
-| 01 | [**Premier League Predictor**](https://github.com/papisho/premier-league-predictor) | Match forecasting with walk-forward evaluation, a promotion gate, and a daily MLOps pipeline |
+| 01 | [**Premier League Predictor**](https://premier-league-predict.streamlit.app/) | Match forecasting with walk-forward evaluation, a promotion gate, and a daily MLOps pipeline |
 | 02 | [**Siftline**](https://siftline-psi.vercel.app) | A calmer reading desk for AI, cybersecurity, and tech curated feeds, source-linked answers, radar,and briefings |
 | 03 | [**TrackerU**](https://www.trackeru.app) | Player-development platform for soccer coaches and athletes |
 | 04 | [**BuildWise**](https://buildwise-amber-alpha.vercel.app/) | Site-screening tool for housing developers - zoning, parcel facts, and constraints |
