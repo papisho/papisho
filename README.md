@@ -21,9 +21,9 @@ that retrains daily and grades itself against the bookmakers.
 | Project | What it is |
 | --- | --- |
 | [**Premier League Predictor**](https://github.com/papisho/premier-league-predictor) | Match forecasting with walk-forward evaluation, a promotion gate, and a daily MLOps pipeline |
-| [**NarrateFlow**](https://github.com/papisho/narrateflow) | Multimodal content studio — one topic in, publish-ready image, narration, music, and video out |
+| [**NarrateFlow**](https://github.com/papisho/narrateflow) | Multimodal content studio - one topic in, publish-ready image, narration, music, and video out |
 | [**TrackerU**](https://www.trackeru.app) | Player-development platform for soccer coaches and athletes |
-| [**BuildWise**](https://github.com/papisho/buildwise-housing-hackathon) | Site-screening tool for housing developers — zoning, parcel facts, and constraints |
+| [**BuildWise**](https://github.com/papisho/buildwise-housing-hackathon) | Site-screening tool for housing developers - zoning, parcel facts, and constraints |
 | [**TakeMeter**](https://github.com/papisho/TakeMeter) | Fine-tuned classifier that scores discourse quality in online communities |
 
 <br/>
