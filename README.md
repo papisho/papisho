@@ -4,7 +4,7 @@
 
 **Cybersecurity · AI · Building**
 
-CMU student. I turn curiosity into systems people can actually use —
+CMU student. I turn curiosity into systems people can actually use,
 forecasts that retrain themselves, tools that make messy information usable,
 and products that sit at the edge of security and AI.
 
@@ -28,7 +28,7 @@ that retrains daily and grades itself against the bookmakers.
 | | Project | What it is |
 | :---: | --- | --- |
 | 01 | [**Premier League Predictor**](https://github.com/papisho/premier-league-predictor) | Match forecasting with walk-forward evaluation, a promotion gate, and a daily MLOps pipeline |
-| 02 | [**Siftline**](https://siftline-psi.vercel.app) | A calmer reading desk for AI, cybersecurity, and tech — curated feeds, source-linked answers, and briefings |
+| 02 | [**Siftline**](https://siftline-psi.vercel.app) | A calmer reading desk for AI, cybersecurity, and tech curated feeds, source-linked answers, and briefings |
 | 03 | [**TrackerU**](https://www.trackeru.app) | Player-development platform for soccer coaches and athletes |
 | 04 | [**BuildWise**](https://github.com/papisho/buildwise-housing-hackathon) | Site-screening tool for housing developers - zoning, parcel facts, and constraints |
 | 05 | [**NarrateFlow**](https://github.com/papisho/narrateflow) | Multimodal content studio - one topic in, publish-ready image, narration, music, and video out |
